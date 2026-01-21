@@ -4,8 +4,7 @@
 
 Real-Time Messaging, Instant Connections
 
-![Languages](https://img.shields.io/github/languages/top/your-username/talkstream?style=flat-square&color=blue)
-![License](https://img.shields.io/github/license/your-username/talkstream?style=flat-square)
+![Languages](https://img.shields.io/github/languages/top/KeshavBaviskar/talkstream?style=flat-square&color=blue)
 
 *Powered by cutting-edge technologies:*
 
@@ -150,3 +149,4 @@ talkstream/
 │   │   ├── messageRoutes.js
 │   │   └── userRoutes.js
 │   └── ...                 # Other server files
+
